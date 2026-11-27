@@ -1,0 +1,7 @@
+# Never commit registry or signing keys
+*.pem
+key.pem
+mcp-registry-auth
+proof-record.txt
+dns-txt-record.txt
+.mcp-publisher/
