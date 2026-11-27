@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "com.speedysticks/mcp",
+  "name": "io.github.Bitwiz12/speedy-sticks-mcp",
   "title": "Speedy Sticks MCP",
   "description": "MCP for lab testing and mobile phlebotomy: AI agents book at-home blood draws in all 50 states.",
   "websiteUrl": "https://www.speedysticks.com/mcp",

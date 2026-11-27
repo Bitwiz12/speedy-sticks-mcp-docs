@@ -126,7 +126,7 @@ The public server also exposes resources for the service catalog, booking policy
 
 ## Official registry metadata
 
-`server.json` in this repository is the metadata for publishing the remote server to the official MCP Registry under the namespace `com.speedysticks/mcp`. The registry lists the public endpoint first, then the clinic endpoint (which requires a Bearer assistant key).
+`server.json` in this repository is the metadata for publishing the remote server to the official MCP Registry under the name `io.github.Bitwiz12/speedy-sticks-mcp`. The registry lists the public endpoint first, then the clinic endpoint (which requires a Bearer assistant key).
 
 ## Links
 
