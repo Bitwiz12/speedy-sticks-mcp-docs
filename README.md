@@ -68,6 +68,30 @@ ChatGPT, Claude.ai, and similar products: add `https://mcp.speedysticks.com/publ
 
 Replace `YOUR_ASSISTANT_KEY` with the key from the client portal (API + MCP Access). The value must include the `Bearer ` prefix.
 
+
+## Plugin and extension manifests
+
+This public docs repository also carries the manifests that Gemini CLI, Cursor, and Grok Build use to connect to the public endpoint. Listings should use `https://mcp.speedysticks.com/public/mcp` only. The clinic endpoint is not included in these manifests.
+
+- `gemini-extension.json`: Gemini CLI extension. After this repo is tagged, the [Gemini CLI extension gallery](https://geminicli.com/extensions) crawls repositories with the `gemini-cli-extension` topic.
+- `plugin.json` and `mcp.json`: Cursor / Agent Plugins package. Submit the repository URL at [cursor.com/marketplace/publish](https://cursor.com/marketplace/publish).
+- `.mcp.json`: Open Plugins / [cursor.directory](https://cursor.directory/plugins/new) auto-detection, and Grok Build.
+- `.cursor-plugin/plugin.json` and `.grok-plugin/plugin.json`: Cursor and Grok metadata, including the logo at `assets/icon-512.png`.
+
+### Gemini CLI
+
+```bash
+gemini extensions install https://github.com/Bitwiz12/speedy-sticks-mcp-docs
+```
+
+### Cursor
+
+Install from the Cursor Marketplace once the listing is approved, or add the public URL as a custom MCP server using the `mcp.json` example in Setup above.
+
+### Grok
+
+In the Grok app: [grok.com/connectors](https://grok.com/connectors), New Connector, then Custom, and paste `https://mcp.speedysticks.com/public/mcp`. Grok Build users can install from the plugin marketplace once the catalog PR is merged.
+
 ## Public tools
 
 These are the tools advertised by `https://mcp.speedysticks.com/public/mcp` via `tools/list`. Names and descriptions are taken from the live server.

@@ -1,0 +1,12 @@
+{
+  "name": "speedy-sticks",
+  "version": "0.1.0",
+  "description": "Book and manage at-home blood draws with Speedy Sticks. Check coverage, see prices, schedule a certified phlebotomist, and track or cancel visits.",
+  "mcpServers": {
+    "speedy-sticks": {
+      "url": "https://mcp.speedysticks.com/public/mcp",
+      "type": "http",
+      "timeout": 30000
+    }
+  }
+}

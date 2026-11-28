@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "speedy-sticks",
+  "version": "0.1.0",
+  "description": "Book and manage at-home blood draws with Speedy Sticks. Check coverage, see prices, schedule a certified phlebotomist, and track or cancel visits.",
+  "author": {
+    "name": "Speedy Sticks LLC",
+    "email": "info@speedysticks.com",
+    "url": "https://www.speedysticks.com"
+  },
+  "homepage": "https://www.speedysticks.com/mcp",
+  "repository": "https://github.com/Bitwiz12/speedy-sticks-mcp-docs",
+  "license": "MIT",
+  "keywords": ["speedy-sticks", "speedysticks", "mobile-phlebotomy"]
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "speedy-sticks": {
+      "type": "streamable-http",
+      "url": "https://mcp.speedysticks.com/public/mcp"
+    }
+  }
+}

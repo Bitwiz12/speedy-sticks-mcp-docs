@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "speedy-sticks": {
+      "type": "http",
+      "url": "https://mcp.speedysticks.com/public/mcp"
+    }
+  }
+}
