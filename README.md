@@ -131,6 +131,7 @@ The public server also exposes resources for the service catalog, booking policy
 ## Links
 
 - Product and setup: https://www.speedysticks.com/mcp
+- Glama connector: https://glama.ai/mcp/connectors/io.github.Bitwiz12/speedy-sticks-mcp
 - Partner API: https://www.speedysticks.com/mobile-phlebotomy-api
 - Privacy policy: https://speedysticks.com/privacy-policy
 - Terms and conditions: https://www.speedysticks.com/terms-and-conditions-speedy-sticks-mobile-phlebotomy-services/
